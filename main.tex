@@ -1,0 +1,125 @@
+\documentclass[10pt,a4paper,ragged2e,withhyper]{altacv}
+
+\geometry{left=1.1cm,right=1.1cm,top=0.8cm,bottom=1.5cm,columnsep=1.2cm}
+
+\usepackage{paracol}
+
+\ifxetexorluatex
+  \setmainfont[
+    FakeBold = 1.2
+  ]{Arial}
+\else
+  \usepackage[T1]{fontenc}
+\fi
+
+
+
+\definecolor{DarkSlateGrey}{HTML}{2E2E2E}
+\colorlet{name}{DarkSlateGrey}
+\colorlet{tagline}{DarkSlateGrey}
+\colorlet{heading}{DarkSlateGrey}
+\colorlet{accent}{DarkSlateGrey}
+\colorlet{body}{DarkSlateGrey}
+
+\renewcommand{\cvRatingMarker}{\faCircle}
+
+\begin{document}
+
+\name{Akshay Gour}
+\tagline{Software Engineer | Python Developer}
+
+\personalinfo{
+  \email{akshay.gaur2407@gmail.com}
+  \phone{+91 8273581655}
+  \location{Mathura, UP}
+  \github{akshaygaur2407}
+  \linkedin{akshaygour}
+  \printinfo{\faCode}{LeetCode}[https://leetcode.com/u/Akshaygour/]
+}
+
+\makecvheader
+
+\columnratio{0.5}
+\begin{paracol}{2}
+
+% ---------- LEFT COLUMN ----------
+\cvsection{Experience}
+
+\cvevent{Software Engineer}{Restaverse}{04/2024 -- Present}{Mumbai}
+\begin{itemize}
+  \item \textbf{Refactored} \textbf{10,000+ lines} of legacy code by restructuring inefficient modules, eliminating redundancies, and improving code readability, which significantly diminished technical debt and refined the scalability.
+  \item \textbf{Developed} \textbf{15+ scalable APIs}, improving backend data handling speed by \textbf{~20\%} and reducing errors.
+  \item Optimized \textbf{SQL queries} with \textbf{advanced indexing} and \textbf{query refactoring}, cutting execution time by \textbf{up to 60\%} and achieving \textbf{1.5x–5x speedup}.
+  \item Architected scalable asynchronous processing using \textbf{Redis} for message queuing and \textbf{Celery} for task management, creating \textbf{20+ reusable APIs}, minimizing redundant API calls, lowering server load by \textbf{~10\%}, and cutting response times by \textbf{~30\%}.
+  \item Migrated application code from \textbf{AWS Lambda} to \textbf{EC2}, configuring load balancers for optimal traffic distribution, reducing latency by \textbf{~20\%}.
+  \item Built an internal messaging system using \textbf{Socket.IO}, enabling real-time chat for \textbf{~100 concurrent users} with \textbf{99\%+} delivery success rate.
+  \item Integrated \textbf{CI/CD pipelines} with \textbf{GitHub Actions}, automating builds, tests, and deployments—cutting deployment time by \textbf{~40\%}.
+  \item Designed and implemented an \textbf{AI-powered intelligent data query system} that allowed users to request \textbf{customized insights from sales data} in natural language, automatically translating requests into optimized queries and delivering precise analytics.
+  \item Developed an \textbf{automated review response system} leveraging \textbf{generative AI} (LLMs) to draft and post context-aware replies to customer reviews, reducing manual effort by \textbf{~80\%}.
+  \item Integrated multiple APIs from \textbf{4 POS systems} to fetch real-time sales and order data, \textbf{enabling live performance} tracking for restaurants.\end{itemize}
+
+\divider
+
+\cvevent{Software Engineer}{C2FO}{08/2023 -- 12/2023}{Noida}
+\begin{itemize}
+\item  \textbf{Created 15+} reusable UI components using React, which enhanced uniform design throughout the platform and streamlined the development process, reducing feature development time by 25\%.
+\item Strengthened the quality of pre-existing code by addressing inconsistencies and successfully reduced the bug count by \textbf{30\%}.
+\end{itemize}
+
+\switchcolumn
+
+% ---------- RIGHT COLUMN ----------
+\cvsection{Education}
+\cvevent{JSS Academy of Technical Education}{B.Tech IT}{2019 -- 2023}{CGPA: 8.2}
+
+\cvsection{Projects}
+\cvevent{\href{https://video-chat-io-pvvi.onrender.com/}{PeerConnect}}{}{}{}
+\begin{itemize}
+\item A \textbf{WebRTC}-based group video calling application using React and simple-peer, enabling smooth video communication for up to 10 participants per session. 
+\item Implemented \textbf{Socket.IO} for effective signaling and data exchange among users in shared rooms.
+\item Applied \textbf{mesh architecture} to establish peer-to-peer links, ensuring >95\% connection stability across varying network conditions.
+
+\end{itemize}
+
+\divider
+
+\cvevent{ChatConnect}{}{}{}
+\begin{itemize}
+\item Built a real-time chat system using React, FastAPI, and Socket.IO for low-latency 1:1 and group messaging.
+\item Implemented dynamic room management with efficient message broadcasting, reducing server load by ~30\% and enabling scalable group chats.  
+\item Designed real-time read/unread tracking, ensuring 100\% message status consistency across multiple devices.
+\end{itemize}
+
+\cvsection{Skills}
+\cvtag{C++}
+\cvtag{Python}
+\cvtag{DSA}
+\cvtag{MYSQL}
+\cvtag{Kafka}\\
+\cvtag{OOPS}
+\cvtag{JavaScript}
+\cvtag{Fast API}
+\cvtag{ReactJS}\\
+\cvtag{Terraform}
+\cvtag{Docker}
+\cvtag{CI/CD}
+\cvtag{AWS}
+\cvtag{Redux}\\
+\cvtag{MongoDB}
+\cvtag{Restful API}
+\cvtag{Redis}
+\cvtag{SQL}
+
+\cvsection{Achievements}
+{\small
+  \cvevent{Solved 400+ DSA questions across platforms like LeetCode, GFG, etc.}{}{}{}
+  \cvevent{Secured 2\textsuperscript{nd} rank in the tech team based on performance metrics and project impact during 2024–25.}{}{}{}
+}
+
+\cvsection{CERTIFICATIONS}
+{\small
+  \cvevent{The Ultimate React Course 2023: React, Redux}{}{}{}
+}
+
+\end{paracol}
+\end{document}
